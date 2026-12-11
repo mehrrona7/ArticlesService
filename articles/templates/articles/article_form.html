@@ -1,0 +1,14 @@
+{% extends 'articles/base.html' %}
+{% block title %}{% if object %}Редактирование{% else %}Новая статья{% endif %}{% endblock %}
+{% block content %}
+<h1 class="mb-4">{% if object %}Редактирование статьи{% else %}Новая статья{% endif %}</h1>
+<div class="card shadow-sm"><div class="card-body">
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+        <a href="{% url 'articles:article_list' %}" class="btn btn-secondary">Назад</a>
+    </form>
+</div></div>
+<style>form input[type=text],form textarea{display:block;width:100%;padding:.5rem;border:1px solid #ced4da;border-radius:.375rem} form label{display:block;font-weight:600;margin-bottom:.3rem}</style>
+{% endblock %}

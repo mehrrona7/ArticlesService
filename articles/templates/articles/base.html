@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}ArticlesService{% endblock %}</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#202b3c;font:16px/1.6 system-ui,sans-serif}nav{background:#243c65;color:white;padding:16px max(5%,calc((100% - 960px)/2));display:flex;align-items:center;gap:24px;flex-wrap:wrap}nav a{color:white;text-decoration:none}nav strong{font-size:20px}main{max-width:960px;margin:36px auto;padding:0 20px}a{color:#245aa0}.d-flex{display:flex;gap:16px;flex-wrap:wrap}.justify-content-between{justify-content:space-between}.align-items-center{align-items:center}.mb-4{margin-bottom:24px}.mb-3{margin-bottom:16px}.mb-0{margin:0}.card{background:white;border:1px solid #dfe5ee;border-radius:12px}.card-body{padding:24px}.shadow-sm{box-shadow:0 4px 12px #243c650c}.h4{font-size:22px;margin-top:0}.text-muted{color:#627087}.small{font-size:14px}.btn{display:inline-block;padding:10px 16px;border:1px solid #245aa0;border-radius:7px;text-decoration:none;cursor:pointer;font:inherit}.btn-primary{background:#245aa0;color:white}.btn-secondary{background:#e8edf5;border-color:#dfe5ee;color:#263a57}.btn-outline-primary{background:white;color:#245aa0}.btn-sm{padding:6px 12px;font-size:14px}.alert{padding:16px;background:#e8f0fd;border-radius:8px}.errorlist{color:#a32222}form textarea{min-height:180px}footer{max-width:960px;margin:40px auto;padding:0 20px;color:#627087;font-size:14px}
+</style>
+</head>
+<body><nav><strong>ArticlesService</strong><a href="{% url 'articles:article_list' %}">Все статьи</a><a href="{% url 'articles:article_create' %}">Новая статья</a><a href="{% url 'articles:article_api' %}">REST API</a><a href="{% url 'admin:index' %}">Админка</a></nav><main>{% block content %}{% endblock %}</main><footer>Учебная лабораторная работа · Django и Django REST Framework</footer></body>
+</html>
